@@ -1,0 +1,5 @@
+# Board Game Cafe Tracker data file
+GAME|1|Catan|Strategy|3|4|Medium|true
+MEMBER|1|Akash D'Costa|01711189789|Regular
+RENTAL|1|1|1|2026-12-06|2026-12-13|2026-12-06|0.0|true|0.0|N/A|NOT REQUIRED
+RENTAL|2|1|1|2026-12-06|2026-12-13|2026-12-06|0.0|true|0.0|N/A|NOT REQUIRED
